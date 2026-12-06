@@ -63,7 +63,7 @@ Built on Base for fast, low-cost transactions.
 
 How to CREATE an account
 
-Go here 👉🏾 https://basematch.app
+Go here 👉🏾 https://base-match-git-main-kodazenjis-projects.vercel.app
 
 1️⃣ Create an account with email or connect a wallet (MetaMask or any EVM wallet)
 
